@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1d2926;
+  background: #f3f5f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #1d2926;
+  --muted: #71807a;
+  --line: #e7ebe5;
+  --green: #287c6c;
+  --green-dark: #1d6457;
+  --green-pale: #e6f1ed;
+  --paper: #ffffff;
+  --canvas: #f3f5f1;
+  --gold: #d9a358;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: var(--canvas); }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+#root { min-height: 100vh; }
+::selection { color: #133b33; background: #cce6dc; }
